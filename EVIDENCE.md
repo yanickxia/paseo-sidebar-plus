@@ -1,6 +1,6 @@
 # Host aggregation UI acceptance evidence for finly/paseo-sidebar-plus#41
 
-These artifacts cover the Host aggregation revision through follow-up commit `84658d0`. They live on this separate evidence branch so the implementation MR contains only product code and documentation. The earlier quick-switch-only captures remain in history but are no longer the current acceptance scope.
+These artifacts cover the Host aggregation revision through the New group fix in `d94521a`. They live on this separate evidence branch so the implementation MR contains only product code and documentation. The earlier quick-switch-only captures remain in history but are no longer the current acceptance scope.
 
 ## Environment
 
@@ -25,6 +25,7 @@ These artifacts cover the Host aggregation revision through follow-up commit `84
 | Empty duplicate registration | A third desktop project with the shared remote but no workspace forces the native placement fallback. Its removal restores the merged view |
 | Compact layout | 390×844 shows both Host sections and a toolbar without horizontal overflow |
 | Offline legacy normalization | Two host-qualified aliases are removed through Move to group > Ungrouped while macbook-pro is offline. `membership` is `{}` offline and after reconnect; old aliases do not revive |
+| New group in non-Project modes | New group is visible and usable in Status, Labels, and Host. Saving returns to Project and immediately reveals the group. Canceling from Status leaves Status unchanged and creates nothing |
 
 The pure test suite has 5 tests, including a consumer-path placement-shaped collision check for canonical persisted keys and settings translation.
 
@@ -41,5 +42,9 @@ The pure test suite has 5 tests, including a consumer-path placement-shaped coll
 | `host-compact-by-host.png` | Compact Host sections without toolbar overflow |
 | `legacy-membership.png` | Legacy membership under the two host-qualified aliases before going offline |
 | `offline-ungroup-persists.png` | The offline Ungrouped result remains after reconnecting macbook-pro |
+| `bug-status-new-group-visible.png` | New group remains visible in Status instead of disappearing |
+| `bug-host-group-created.png` | The Host group created from Host immediately appears in Project |
+
+`new-group-acceptance.json` records all four New group regression assertions, and `new-group-regression.mjs` is the repeatable harness.
 
 The harness closes all isolated applications, daemons, and displays after evidence collection.

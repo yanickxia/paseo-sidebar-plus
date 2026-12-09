@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "name": "Status 模式创建 New group",
+      "status": "passed",
+      "evidence": "Status 的工具栏按钮可用，保存后切回 Project 并显示 Status group"
+    },
+    {
+      "name": "Labels 模式创建 New group",
+      "status": "passed",
+      "evidence": "Labels 的工具栏按钮可用，保存后切回 Project 并显示 Labels group"
+    },
+    {
+      "name": "Host 模式创建 New group",
+      "status": "passed",
+      "evidence": "Host 的工具栏按钮可用，保存后切回 Project 并显示 Host group"
+    },
+    {
+      "name": "取消 New group 不改变分组模式",
+      "status": "passed",
+      "evidence": "从 Status 打开并取消后仍停留 Status"
+    }
+  ]
+}
