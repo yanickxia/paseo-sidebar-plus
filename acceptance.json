@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Project 初始分组",
+    "status": "passed",
+    "evidence": "alpha / beta 项目分区正确显示 3 个工作区；工具栏存在 Group by: Project（01-project.png）"
+  },
+  {
+    "name": "Project → Status",
+    "status": "passed",
+    "evidence": "Done 分区包含 3 个工作区；Display preferences 选中 Status；display.json 为 status（02-status.png、07-compact-preferences-status.png）"
+  },
+  {
+    "name": "Status → Labels",
+    "status": "passed",
+    "evidence": "frontend 分组包含 Alpha one，Unlabelled 包含 Alpha two / Beta one；display.json 为 label（04-labels.png）"
+  },
+  {
+    "name": "插件重载持久化",
+    "status": "passed",
+    "evidence": "paseo plugin reload 后插件为 running，Labels 与两个标签分区保持不变"
+  },
+  {
+    "name": "Labels → Project 完整循环",
+    "status": "passed",
+    "evidence": "恢复项目分区和 New group 按钮（05-project-after-reload.png）"
+  },
+  {
+    "name": "390×844 紧凑布局",
+    "status": "passed",
+    "evidence": "工具栏无溢出，按钮可切换分组，Display preferences 选中值同步（06-compact-status.png、07-compact-preferences-status.png）"
+  },
+  {
+    "name": "深色主题",
+    "status": "passed",
+    "evidence": "Status → Labels 切换成功，按钮、标题、标签与工作区文本可读（09-compact-labels-dark.png）"
+  },
+  {
+    "name": "静态检查",
+    "status": "passed",
+    "evidence": "npm run typecheck、git diff --check、客户端 DOM-only API 审计通过"
+  }
+]
