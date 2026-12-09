@@ -1,42 +1,79 @@
-[
-  {
-    "name": "Project 初始分组",
-    "status": "passed",
-    "evidence": "alpha / beta 项目分区正确显示 3 个工作区；工具栏存在 Group by: Project（01-project.png）"
-  },
-  {
-    "name": "Project → Status",
-    "status": "passed",
-    "evidence": "Done 分区包含 3 个工作区；Display preferences 选中 Status；display.json 为 status（02-status.png、07-compact-preferences-status.png）"
-  },
-  {
-    "name": "Status → Labels",
-    "status": "passed",
-    "evidence": "frontend 分组包含 Alpha one，Unlabelled 包含 Alpha two / Beta one；display.json 为 label（04-labels.png）"
-  },
-  {
-    "name": "插件重载持久化",
-    "status": "passed",
-    "evidence": "paseo plugin reload 后插件为 running，Labels 与两个标签分区保持不变"
-  },
-  {
-    "name": "Labels → Project 完整循环",
-    "status": "passed",
-    "evidence": "恢复项目分区和 New group 按钮（05-project-after-reload.png）"
-  },
-  {
-    "name": "390×844 紧凑布局",
-    "status": "passed",
-    "evidence": "工具栏无溢出，按钮可切换分组，Display preferences 选中值同步（06-compact-status.png、07-compact-preferences-status.png）"
-  },
-  {
-    "name": "深色主题",
-    "status": "passed",
-    "evidence": "Status → Labels 切换成功，按钮、标题、标签与工作区文本可读（09-compact-labels-dark.png）"
-  },
-  {
-    "name": "静态检查",
-    "status": "passed",
-    "evidence": "npm run typecheck、git diff --check、客户端 DOM-only API 审计通过"
+{
+  "results": [
+    {
+      "name": "同一 remote 跨 Host 合并，同名不同 remote 不合并",
+      "status": "passed",
+      "evidence": "共享 code.byted.org remote 的 skills 含 3 个 Workspace；GitHub remote 的同名 skills 独立含 1 个"
+    },
+    {
+      "name": "从合并项目打开 mac Workspace",
+      "status": "passed",
+      "evidence": "paseo://app/h/srv_cWPzBeswBMsm/workspace/wks_0545413533ba0806"
+    },
+    {
+      "name": "跨 Host Workspace 操作保持原 ref",
+      "status": "passed",
+      "evidence": "在 macbook-pro 的 Skills mac one 行内创建并分配 frontend 成功"
+    },
+    {
+      "name": "切换打开 desktop Workspace，主机上下文正确",
+      "status": "passed",
+      "evidence": "paseo://app/h/srv_MoR-JbEgef_E/workspace/wks_242dff80e2778ab0"
+    },
+    {
+      "name": "合并项目批量归档覆盖全部 Host 且不误选其他仓库",
+      "status": "passed",
+      "evidence": "选择页只列出 desktop 两个和 mac 一个共享 remote 的 Workspace；未执行归档"
+    },
+    {
+      "name": "Project → Status 快切",
+      "status": "passed",
+      "evidence": "Done 状态分区显示"
+    },
+    {
+      "name": "Status → Labels 快切",
+      "status": "passed",
+      "evidence": "frontend 含 mac Workspace，Unlabelled 含其余三个"
+    },
+    {
+      "name": "By Host 真正分组",
+      "status": "passed",
+      "evidence": "desktop-office 和 macbook-pro 各一个分区，各含两个 Workspace"
+    },
+    {
+      "name": "Display preferences 与快切同步",
+      "status": "passed",
+      "evidence": "Host 在四项选择器中唯一高亮"
+    },
+    {
+      "name": "Host 偏好经插件重载持久化",
+      "status": "passed",
+      "evidence": "display.json grouping=host，重载后仍为两个 Host 分区"
+    },
+    {
+      "name": "Host → Project 快切后仍真正合并",
+      "status": "passed",
+      "evidence": "恢复两个逻辑项目，跨 Host 的共享项目仍含三个 Workspace"
+    },
+    {
+      "name": "空项目也纳入同 Host 唯一性规则",
+      "status": "passed",
+      "evidence": "desktop-office 增加同 remote 的无 Workspace 项目后，共享项目按原生规则退回 placement，不再错误跨 Host 合并"
+    },
+    {
+      "name": "移除空重复项目后恢复逻辑合并",
+      "status": "passed",
+      "evidence": "恢复共享项目三个 Workspace，另一个 remote 保持独立"
+    },
+    {
+      "name": "390×844 紧凑布局 By Host",
+      "status": "passed",
+      "evidence": "两个 Host 分区可操作，快切按钮无横向溢出且持久化选择同步"
+    }
+  ],
+  "notes": {
+    "macOpenUrl": "paseo://app/h/srv_cWPzBeswBMsm/workspace/wks_0545413533ba0806",
+    "desktopOpenUrl": "paseo://app/h/srv_MoR-JbEgef_E/workspace/wks_242dff80e2778ab0",
+    "emptyDuplicateProjectId": "prj_5da8caaefc2ef14c"
   }
-]
+}

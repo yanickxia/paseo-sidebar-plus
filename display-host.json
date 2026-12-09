@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "values": {
+    "fields": {
+      "branch": "line2",
+      "project": "hidden",
+      "pullRequest": "line3",
+      "checks": "line3",
+      "services": "line3",
+      "labels": "line3",
+      "diffStats": "line3"
+    },
+    "title": "title",
+    "grouping": "host",
+    "checksDisplay": "iconAndText",
+    "sort": "created",
+    "manualOrder": false,
+    "openTopWorkspaceOn": "off",
+    "projectIcons": "sidebarPlus",
+    "showHosts": true,
+    "hostColors": {},
+    "showSearchField": true,
+    "showBackground": false,
+    "showLastActivity": true,
+    "showRunningAgents": true,
+    "textSize": "default",
+    "rowHeight": "default",
+    "indentation": "small",
+    "sectionRowLimit": 6,
+    "sectionAgeLimitDays": 30
+  }
+}

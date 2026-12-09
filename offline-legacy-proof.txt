@@ -1,0 +1,75 @@
+{
+  "id": "sidebar-plus",
+  "path": "/tmp/opencode/paseo-sidebar-plus",
+  "enabled": true,
+  "status": "running",
+  "name": "Sidebar+",
+  "description": "Organize sidebar projects into groups and subgroups, and see status, pull requests, and checks on every workspace.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/00-thumbnail.png",
+    "assets/sidebar-plus-demo.mp4",
+    "assets/01-hero.png",
+    "assets/02-collapsed.png",
+    "assets/03-group-editor.png",
+    "assets/04-display-preferences.png",
+    "assets/05-group-by-status.png",
+    "assets/06-search.png",
+    "assets/07-workspace-menu.png",
+    "assets/08-labels-picker.png",
+    "assets/09-bulk-archive.png"
+  ],
+  "installation": {
+    "identity": {
+      "kind": "directory",
+      "path": "/tmp/opencode/paseo-sidebar-plus"
+    }
+  }
+}
+{
+  "id": "sidebar-plus",
+  "path": "/tmp/opencode/paseo-sidebar-plus",
+  "enabled": false,
+  "status": "disabled",
+  "name": "Sidebar+",
+  "description": "Organize sidebar projects into groups and subgroups, and see status, pull requests, and checks on every workspace.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/00-thumbnail.png",
+    "assets/sidebar-plus-demo.mp4",
+    "assets/01-hero.png",
+    "assets/02-collapsed.png",
+    "assets/03-group-editor.png",
+    "assets/04-display-preferences.png",
+    "assets/05-group-by-status.png",
+    "assets/06-search.png",
+    "assets/07-workspace-menu.png",
+    "assets/08-labels-picker.png",
+    "assets/09-bulk-archive.png"
+  ],
+  "installation": {
+    "identity": {
+      "kind": "directory",
+      "path": "/tmp/opencode/paseo-sidebar-plus"
+    }
+  }
+}
+{
+  "action": "stopped",
+  "pid": 3633182,
+  "forced": false,
+  "usedLifecycleRpc": false,
+  "home": "/tmp/opencode/sidebar-plus-host-e2e/mac-home"
+}
+{
+  "action": "started",
+  "home": "/tmp/opencode/sidebar-plus-host-e2e/mac-home",
+  "pid": 3635964,
+  "listen": "127.0.0.1:17688",
+  "logPath": "/tmp/opencode/sidebar-plus-host-e2e/mac-home/daemon.log"
+}
+{
+  "status": "passed",
+  "offlineMembership": {},
+  "reconnectedMembership": {}
+}
