@@ -1,6 +1,6 @@
 # Host aggregation UI acceptance evidence for finly/paseo-sidebar-plus#41
 
-These artifacts cover the opt-in Host aggregation and Host row-field revision in `233bd1c`. They live on this separate evidence branch so the implementation MR contains only product code and documentation. The earlier quick-switch-only captures remain in history but are no longer the current acceptance scope.
+These artifacts cover the opt-in Host aggregation and Host row-field revision, ending with Project / Status-only grouping in `40788ee`. They live on this separate evidence branch so the implementation MR contains only product code and documentation. The earlier quick-switch-only captures remain in history but are no longer the current acceptance scope.
 
 ## Environment
 
@@ -29,6 +29,7 @@ These artifacts cover the opt-in Host aggregation and Host row-field revision in
 | Aggregate hosts defaults Off | Missing legacy field is false. Default view has three host-local project headings; turning it on merges the shared 3 workspaces, and turning it off again restores them |
 | All contributing hosts on Project headings | Merged heading shows desktop-office and macbook-pro, not an arbitrary single host. Show hosts only controls those labels, while By Host still forms host sections |
 | Host workspace row field | New Host field has Line 2, Line 3, and Off placements. Saving and reload retain aggregateHosts=true and Host=line2. It is separate from project-level Show hosts |
+| Project / Status only | The quick switch and preferences no longer offer Label or By Host. Legacy grouping values host and label fall back to Project. Optional aggregation and the optional row field remain active |
 
 The pure test suite has 5 tests, including a consumer-path placement-shaped collision check for canonical persisted keys and settings translation.
 
@@ -50,8 +51,9 @@ The pure test suite has 5 tests, including a consumer-path placement-shaped coll
 | `toggle-off-default.png` | Aggregate hosts Off keeps host-local Project titles |
 | `toggle-on-all-host-tags.png` | Aggregate hosts On shows both host badges on a merged Project while keeping its name visible |
 | `host-field-line2.png` | Independent Host row field displays the correct source host on Line 2 |
+| `two-group-modes.png` | Group by is limited to Project and Status |
 
-`aggregate-toggle-acceptance.json` records the 8 opt-in assertions, `aggregate-toggle-acceptance.mjs` records its repeatable harness, and `display-aggregate-on.json` captures the persisted aggregateHosts=true and Host=line2 settings.
+`aggregate-toggle-acceptance.json` records the 8 opt-in assertions, `aggregate-toggle-acceptance.mjs` records its repeatable harness, and `display-aggregate-on.json` captures the persisted aggregateHosts=true and Host=line2 settings. `two-modes-acceptance.json` and `two-modes-acceptance.mjs` record the three Project / Status-only checks, including the two legacy fallback cases.
 
 `new-group-acceptance.json` records all four New group regression assertions, and `new-group-regression.mjs` is the repeatable harness.
 

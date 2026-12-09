@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "name": "host 旧偏好安全回退到 Project",
+      "status": "passed",
+      "evidence": "仅剩 Project 和 Status；不会命中已经移除的 by host"
+    },
+    {
+      "name": "label 旧偏好安全回退到 Project",
+      "status": "passed",
+      "evidence": "仅剩 Project 和 Status；不会命中已经移除的 by label"
+    },
+    {
+      "name": "Display preferences 仅保留 Project / Status",
+      "status": "passed",
+      "evidence": "两项分组与独立 Aggregate hosts 开关共存，Host 行字段仍可用"
+    }
+  ]
+}
