@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "name": "Aggregate hosts 默认 Off 保持原项目视图",
+      "status": "passed",
+      "evidence": "缺失 aggregateHosts 字段时按 false 处理，skills 分属 desktop、mac 和另一个 remote，共 3 个标题"
+    },
+    {
+      "name": "开启聚合后同 remote 合并且标题显示全部 Host",
+      "status": "passed",
+      "evidence": "skillsdesktop-officemacbook-pro3"
+    },
+    {
+      "name": "Show hosts 关闭仅隐藏标记",
+      "status": "passed",
+      "evidence": "Project 仍聚合，但 By Host 分区仍然存在"
+    },
+    {
+      "name": "SHOW Host 设为 Line 2",
+      "status": "passed",
+      "evidence": "desktop 行显示 desktop-office，mac 行显示 macbook-pro"
+    },
+    {
+      "name": "SHOW Host 设为 Line 3",
+      "status": "passed",
+      "evidence": "行内 Host 显示可由 Line 2 切至 Line 3"
+    },
+    {
+      "name": "SHOW Host 设为 Off 隐藏行字段",
+      "status": "passed",
+      "evidence": "行字段隐藏不影响 Project 标题来源标记"
+    },
+    {
+      "name": "聚合与 Host 字段重载后持久化",
+      "status": "passed",
+      "evidence": "两个插件安装均 reload；共享 remote 仍合并，行字段仍为 line2"
+    },
+    {
+      "name": "再次关闭 Aggregate hosts 恢复原始 Project 展示",
+      "status": "passed",
+      "evidence": "重新得到 3 个项目标题，开关行为可逆"
+    }
+  ]
+}

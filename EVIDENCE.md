@@ -1,6 +1,6 @@
 # Host aggregation UI acceptance evidence for finly/paseo-sidebar-plus#41
 
-These artifacts cover the Host aggregation revision through the New group fix in `d94521a`. They live on this separate evidence branch so the implementation MR contains only product code and documentation. The earlier quick-switch-only captures remain in history but are no longer the current acceptance scope.
+These artifacts cover the opt-in Host aggregation and Host row-field revision in `233bd1c`. They live on this separate evidence branch so the implementation MR contains only product code and documentation. The earlier quick-switch-only captures remain in history but are no longer the current acceptance scope.
 
 ## Environment
 
@@ -26,6 +26,9 @@ These artifacts cover the Host aggregation revision through the New group fix in
 | Compact layout | 390×844 shows both Host sections and a toolbar without horizontal overflow |
 | Offline legacy normalization | Two host-qualified aliases are removed through Move to group > Ungrouped while macbook-pro is offline. `membership` is `{}` offline and after reconnect; old aliases do not revive |
 | New group in non-Project modes | New group is visible and usable in Status, Labels, and Host. Saving returns to Project and immediately reveals the group. Canceling from Status leaves Status unchanged and creates nothing |
+| Aggregate hosts defaults Off | Missing legacy field is false. Default view has three host-local project headings; turning it on merges the shared 3 workspaces, and turning it off again restores them |
+| All contributing hosts on Project headings | Merged heading shows desktop-office and macbook-pro, not an arbitrary single host. Show hosts only controls those labels, while By Host still forms host sections |
+| Host workspace row field | New Host field has Line 2, Line 3, and Off placements. Saving and reload retain aggregateHosts=true and Host=line2. It is separate from project-level Show hosts |
 
 The pure test suite has 5 tests, including a consumer-path placement-shaped collision check for canonical persisted keys and settings translation.
 
@@ -44,6 +47,11 @@ The pure test suite has 5 tests, including a consumer-path placement-shaped coll
 | `offline-ungroup-persists.png` | The offline Ungrouped result remains after reconnecting macbook-pro |
 | `bug-status-new-group-visible.png` | New group remains visible in Status instead of disappearing |
 | `bug-host-group-created.png` | The Host group created from Host immediately appears in Project |
+| `toggle-off-default.png` | Aggregate hosts Off keeps host-local Project titles |
+| `toggle-on-all-host-tags.png` | Aggregate hosts On shows both host badges on a merged Project while keeping its name visible |
+| `host-field-line2.png` | Independent Host row field displays the correct source host on Line 2 |
+
+`aggregate-toggle-acceptance.json` records the 8 opt-in assertions, `aggregate-toggle-acceptance.mjs` records its repeatable harness, and `display-aggregate-on.json` captures the persisted aggregateHosts=true and Host=line2 settings.
 
 `new-group-acceptance.json` records all four New group regression assertions, and `new-group-regression.mjs` is the repeatable harness.
 
